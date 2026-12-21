@@ -1,0 +1,87 @@
+{
+  "tasks": [],
+  "habits": [
+    {
+      "id": "h-1",
+      "title": "Morning Routine & Early Wake",
+      "streak": 0,
+      "completedToday": false,
+      "frequency": "Daily",
+      "attribute": "discipline",
+      "expReward": 15
+    },
+    {
+      "id": "h-2",
+      "title": "Strength & Bodyweight Training",
+      "streak": 0,
+      "completedToday": false,
+      "frequency": "Daily",
+      "attribute": "strength",
+      "expReward": 20
+    },
+    {
+      "id": "h-3",
+      "title": "Cardio / Movement Agility",
+      "streak": 0,
+      "completedToday": false,
+      "frequency": "Daily",
+      "attribute": "agility",
+      "expReward": 20
+    },
+    {
+      "id": "h-4",
+      "title": "Optimal 2.5L Hydration",
+      "streak": 0,
+      "completedToday": false,
+      "frequency": "Daily",
+      "attribute": "vitality",
+      "expReward": 15
+    },
+    {
+      "id": "h-5",
+      "title": "Daily Technical / Book Reading",
+      "streak": 0,
+      "completedToday": false,
+      "frequency": "Daily",
+      "attribute": "intelligence",
+      "expReward": 15
+    },
+    {
+      "id": "h-6",
+      "title": "Zero Distraction Deep Work",
+      "streak": 0,
+      "completedToday": false,
+      "frequency": "Daily",
+      "attribute": "focus",
+      "expReward": 20
+    }
+  ],
+  "systemQuests": [
+    {
+      "id": "sys-q1",
+      "title": "Daily Conditioning Protocol",
+      "description": "Execute 20 push-ups, 20 squats, and 15m cardio run.",
+      "questType": "daily",
+      "difficulty": "E",
+      "expReward": 100,
+      "statReward": { "stat": "strength", "amount": 2 },
+      "completed": false,
+      "progress": 0,
+      "target": 3,
+      "category": "Daily Routine"
+    },
+    {
+      "id": "sys-q2",
+      "title": "Deep Knowledge Intake",
+      "description": "Log 60 minutes of study or focus work.",
+      "questType": "daily",
+      "difficulty": "E",
+      "expReward": 120,
+      "statReward": { "stat": "intelligence", "amount": 2 },
+      "completed": false,
+      "progress": 0,
+      "target": 60,
+      "category": "Intellect"
+    }
+  ]
+}

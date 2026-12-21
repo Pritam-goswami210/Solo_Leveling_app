@@ -1,0 +1,9 @@
+{
+  "sound": true,
+  "music": false,
+  "soundVolume": 0.8,
+  "musicVolume": 0.5,
+  "hapticFeedback": true,
+  "theme": "dark-system",
+  "notifications": true
+}

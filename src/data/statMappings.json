@@ -1,0 +1,145 @@
+{
+  "systemMeta": {
+    "version": "1.0.0",
+    "description": "Configurable RPG Stat System mappings linking real-world behaviors to RPG attributes."
+  },
+  "stats": [
+    {
+      "key": "strength",
+      "name": "Strength",
+      "shortCode": "STR",
+      "icon": "Dumbbell",
+      "badgeColor": "text-rose-400 bg-rose-950/30 border-rose-500/40",
+      "barColor": "bg-rose-500",
+      "description": "Physical power, muscular endurance, and resistance training output.",
+      "relatedActivities": [
+        "Push-ups & Calisthenics",
+        "Weightlifting & Resistance Training",
+        "Core & Strength Circuits"
+      ]
+    },
+    {
+      "key": "agility",
+      "name": "Agility",
+      "shortCode": "AGI",
+      "icon": "Zap",
+      "badgeColor": "text-emerald-400 bg-emerald-950/30 border-emerald-500/40",
+      "barColor": "bg-emerald-500",
+      "description": "Speed, dynamic movement, reaction velocity, and cardiovascular pacing.",
+      "relatedActivities": [
+        "Running & Sprint Intervals",
+        "Jump Rope & Footwork",
+        "Mobility & Dynamic Stretching"
+      ]
+    },
+    {
+      "key": "vitality",
+      "name": "Vitality",
+      "shortCode": "VIT",
+      "icon": "Heart",
+      "badgeColor": "text-teal-400 bg-teal-950/30 border-teal-500/40",
+      "barColor": "bg-teal-500",
+      "description": "Physiological resilience, cellular hydration, sleep quality, and recovery capacity.",
+      "relatedActivities": [
+        "Daily Hydration Target (2L+)",
+        "Consistent 7-8h Sleep Schedule",
+        "Active Recovery & Nutrition"
+      ]
+    },
+    {
+      "key": "discipline",
+      "name": "Discipline",
+      "shortCode": "DIS",
+      "icon": "Shield",
+      "badgeColor": "text-amber-400 bg-amber-950/30 border-amber-500/40",
+      "barColor": "bg-amber-500",
+      "description": "Consistency against friction, unbroken habit streaks, and self-mastery.",
+      "relatedActivities": [
+        "Daily Habit Streak Maintenance",
+        "Completing All Morning Routines",
+        "Overcoming Low-Motivation Resistance"
+      ]
+    },
+    {
+      "key": "intelligence",
+      "name": "Intelligence",
+      "shortCode": "INT",
+      "icon": "BookOpen",
+      "badgeColor": "text-blue-400 bg-blue-950/30 border-blue-500/40",
+      "barColor": "bg-blue-500",
+      "description": "Knowledge acquisition, complex problem-solving, reading, and conceptual synthesis.",
+      "relatedActivities": [
+        "Reading Non-fiction & Technical Books",
+        "Coding & Problem Architecture",
+        "Deep Academic or Skill Research"
+      ]
+    },
+    {
+      "key": "focus",
+      "name": "Focus",
+      "shortCode": "FOC",
+      "icon": "Target",
+      "badgeColor": "text-cyan-400 bg-cyan-950/30 border-cyan-500/40",
+      "barColor": "bg-cyan-500",
+      "description": "Sustained attention, distraction resistance, and cognitive flow immersion.",
+      "relatedActivities": [
+        "Timed Deep Work Pomodoro Blocks",
+        "Mindfulness & Breath Meditation",
+        "Zero-Distraction Execution Sprints"
+      ]
+    }
+  ],
+  "activityRules": {
+    "strength_training": {
+      "activityName": "Strength Training",
+      "statGains": [
+        { "stat": "strength", "amount": 1, "reason": "Resistance training stimulates muscular hypertrophy and progressive physical power." }
+      ]
+    },
+    "running_cardio": {
+      "activityName": "Running & Cardio",
+      "statGains": [
+        { "stat": "agility", "amount": 1, "reason": "Sustained running and footwork develop kinetic agility and movement pace." },
+        { "stat": "vitality", "amount": 1, "reason": "Aerobic conditioning strengthens cardiovascular resilience and systemic vitality." }
+      ]
+    },
+    "studying_deepwork": {
+      "activityName": "Deep Study & Learning",
+      "statGains": [
+        { "stat": "intelligence", "amount": 1, "reason": "Absorbing new concepts and solving difficult problems builds cognitive Intelligence." },
+        { "stat": "focus", "amount": 1, "reason": "Maintaining uninterrupted mental immersion sharpens high-yield Focus." }
+      ]
+    },
+    "meditation_mindfulness": {
+      "activityName": "Meditation & Breathwork",
+      "statGains": [
+        { "stat": "focus", "amount": 1, "reason": "Conscious breath awareness strengthens attention regulation and cognitive clarity." },
+        { "stat": "discipline", "amount": 1, "reason": "Sitting in deliberate stillness cultivates mental resilience and impulse discipline." }
+      ]
+    },
+    "habit_streak": {
+      "activityName": "Habit Consistency Streak",
+      "statGains": [
+        { "stat": "discipline", "amount": 1, "reason": "Executing non-negotiable habits across multiple consecutive days solidifies supreme Discipline." }
+      ]
+    },
+    "hydration_target": {
+      "activityName": "Daily Hydration Target",
+      "statGains": [
+        { "stat": "vitality", "amount": 1, "reason": "Optimal fluid intake supports cellular energy and physiological Vitality." }
+      ]
+    },
+    "sleep_target": {
+      "activityName": "Restful Sleep Cycle",
+      "statGains": [
+        { "stat": "vitality", "amount": 1, "reason": "Reaching restorative sleep hours enables physical recovery and elevated Vitality." }
+      ]
+    },
+    "reading_literature": {
+      "activityName": "Reading & Synthesis",
+      "statGains": [
+        { "stat": "intelligence", "amount": 1, "reason": "Engaging with structured literature expands mental schemas and vocabulary." }
+      ]
+    }
+  }
+}

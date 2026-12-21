@@ -1,0 +1,259 @@
+{
+  "systemMeta": {
+    "version": "1.0.0",
+    "description": "Skill tree and mastery definitions. Skill XP is awarded from real logged activity; it is a game mechanic, not a measurement of real-world ability."
+  },
+  "skillPointsPerPlayerLevel": 1,
+  "trees": [
+    {
+      "id": "body",
+      "name": "Body",
+      "subtitle": "Physical Mastery",
+      "description": "Strength, endurance and movement built from logged training sessions.",
+      "badgeColor": "text-rose-400 bg-rose-950/30 border-rose-500/40",
+      "barColor": "bg-rose-500"
+    },
+    {
+      "id": "mind",
+      "name": "Mind",
+      "subtitle": "Cognitive Mastery",
+      "description": "Knowledge, memory and analytical skill built from logged study and reading.",
+      "badgeColor": "text-blue-400 bg-blue-950/30 border-blue-500/40",
+      "barColor": "bg-blue-500"
+    },
+    {
+      "id": "craft",
+      "name": "Craft",
+      "subtitle": "Applied Execution",
+      "description": "Focus, productivity and communication built from deep work and completed objectives.",
+      "badgeColor": "text-cyan-400 bg-cyan-950/30 border-cyan-500/40",
+      "barColor": "bg-cyan-500"
+    },
+    {
+      "id": "will",
+      "name": "Will",
+      "subtitle": "Discipline & Endurance",
+      "description": "Consistency and recovery built from streaks, sleep and hydration.",
+      "badgeColor": "text-amber-400 bg-amber-950/30 border-amber-500/40",
+      "barColor": "bg-amber-500"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "body-foundation",
+      "name": "Physical Foundation",
+      "tree": "body",
+      "tier": 1,
+      "description": "Base conditioning established through repeated logged training.",
+      "xpPerLevel": 100,
+      "maxLevel": 10,
+      "attribute": "strength",
+      "icon": "Dumbbell",
+      "levelEffects": [
+        "Unlocks strength-focused training log bonuses",
+        "+5% training XP per level",
+        "Training XP bonus scales further"
+      ]
+    },
+    {
+      "id": "body-endurance",
+      "name": "Endurance",
+      "tree": "body",
+      "tier": 2,
+      "description": "Sustained aerobic capacity and pacing control.",
+      "xpPerLevel": 140,
+      "maxLevel": 8,
+      "prerequisites": [{ "skillId": "body-foundation", "level": 3 }],
+      "attribute": "agility",
+      "icon": "Wind",
+      "levelEffects": [
+        "Cardio sessions contribute endurance XP",
+        "+3% cardio XP per level",
+        "Cardio XP bonus scales further"
+      ]
+    },
+    {
+      "id": "body-strength",
+      "name": "Strength Specialist",
+      "tree": "body",
+      "tier": 3,
+      "description": "Advanced resistance training output and progressive overload.",
+      "xpPerLevel": 200,
+      "maxLevel": 8,
+      "minPlayerLevel": 5,
+      "prerequisites": [{ "skillId": "body-foundation", "level": 5 }],
+      "attribute": "strength",
+      "icon": "Swords",
+      "levelEffects": [
+        "Heavy training grants bonus XP",
+        "+4% strength XP per level",
+        "Strength XP bonus scales further"
+      ]
+    },
+    {
+      "id": "mind-foundation",
+      "name": "Cognitive Foundation",
+      "tree": "mind",
+      "tier": 1,
+      "description": "Core comprehension built from reading and study sessions.",
+      "xpPerLevel": 100,
+      "maxLevel": 10,
+      "attribute": "intelligence",
+      "icon": "BookOpen",
+      "levelEffects": [
+        "Study sessions grant mind XP",
+        "+5% study XP per level",
+        "Study XP bonus scales further"
+      ]
+    },
+    {
+      "id": "mind-memory",
+      "name": "Memory Systems",
+      "tree": "mind",
+      "tier": 2,
+      "description": "Retention, recall and structured note synthesis.",
+      "xpPerLevel": 150,
+      "maxLevel": 8,
+      "prerequisites": [{ "skillId": "mind-foundation", "level": 3 }],
+      "attribute": "intelligence",
+      "icon": "Brain",
+      "levelEffects": [
+        "Logged study sessions give bonus memory XP",
+        "+3% retention XP per level",
+        "Retention XP bonus scales further"
+      ]
+    },
+    {
+      "id": "mind-analysis",
+      "name": "Analytical Reasoning",
+      "tree": "mind",
+      "tier": 3,
+      "description": "Breaking complex problems into tractable components.",
+      "xpPerLevel": 200,
+      "maxLevel": 8,
+      "minPlayerLevel": 6,
+      "prerequisites": [{ "skillId": "mind-memory", "level": 3 }],
+      "attribute": "intelligence",
+      "icon": "Lightbulb",
+      "levelEffects": [
+        "Advanced objectives grant analysis XP",
+        "+4% analysis XP per level",
+        "Analysis XP bonus scales further"
+      ]
+    },
+    {
+      "id": "craft-focus",
+      "name": "Deep Focus",
+      "tree": "craft",
+      "tier": 1,
+      "description": "Sustained attention during uninterrupted work blocks.",
+      "xpPerLevel": 100,
+      "maxLevel": 10,
+      "attribute": "focus",
+      "icon": "Target",
+      "levelEffects": [
+        "Focus sessions grant craft XP",
+        "+5% focus XP per level",
+        "Focus XP bonus scales further"
+      ]
+    },
+    {
+      "id": "craft-productivity",
+      "name": "Throughput",
+      "tree": "craft",
+      "tier": 2,
+      "description": "Converting planned objectives into completed ones.",
+      "xpPerLevel": 150,
+      "maxLevel": 8,
+      "prerequisites": [{ "skillId": "craft-focus", "level": 3 }],
+      "attribute": "discipline",
+      "icon": "Zap",
+      "levelEffects": [
+        "Completed tasks grant throughput XP",
+        "+3% completion XP per level",
+        "Completion XP bonus scales further"
+      ]
+    },
+    {
+      "id": "craft-communication",
+      "name": "Communication",
+      "tree": "craft",
+      "tier": 3,
+      "description": "Writing, explaining and coordinating with others clearly.",
+      "xpPerLevel": 180,
+      "maxLevel": 8,
+      "minPlayerLevel": 8,
+      "prerequisites": [{ "skillId": "craft-productivity", "level": 4 }],
+      "attribute": "discipline",
+      "icon": "MessageSquare",
+      "levelEffects": [
+        "Journal entries and notes grant communication XP",
+        "+4% communication XP per level",
+        "Communication XP bonus scales further"
+      ]
+    },
+    {
+      "id": "will-consistency",
+      "name": "Unbroken Chain",
+      "tree": "will",
+      "tier": 1,
+      "description": "Maintaining streaks without breaking the chain.",
+      "xpPerLevel": 100,
+      "maxLevel": 10,
+      "attribute": "discipline",
+      "icon": "Flame",
+      "levelEffects": [
+        "Daily activity grants will XP",
+        "+5% streak XP per level",
+        "Streak XP bonus scales further"
+      ]
+    },
+    {
+      "id": "will-recovery",
+      "name": "Recovery Protocol",
+      "tree": "will",
+      "tier": 2,
+      "description": "Sleep, hydration and rest-day discipline.",
+      "xpPerLevel": 140,
+      "maxLevel": 8,
+      "prerequisites": [{ "skillId": "will-consistency", "level": 3 }],
+      "attribute": "vitality",
+      "icon": "HeartPulse",
+      "levelEffects": [
+        "Sleep and hydration logging grant recovery XP",
+        "+3% recovery XP per level",
+        "Recovery XP bonus scales further"
+      ]
+    },
+    {
+      "id": "will-resilience",
+      "name": "Resilience",
+      "tree": "will",
+      "tier": 3,
+      "description": "Recovering quickly after missed days without abandoning the goal.",
+      "xpPerLevel": 200,
+      "maxLevel": 8,
+      "minPlayerLevel": 10,
+      "prerequisites": [{ "skillId": "will-recovery", "level": 4 }],
+      "attribute": "discipline",
+      "icon": "ShieldCheck",
+      "levelEffects": [
+        "Returning after a break grants resilience XP",
+        "+4% resilience XP per level",
+        "Resilience XP bonus scales further"
+      ]
+    }
+  ],
+  "activitySkillXp": {
+    "strength_training": { "skillId": "body-foundation", "xp": 25 },
+    "running_cardio": { "skillId": "body-endurance", "xp": 20 },
+    "studying_deepwork": { "skillId": "mind-foundation", "xp": 25 },
+    "reading_literature": { "skillId": "mind-memory", "xp": 18 },
+    "habit_streak": { "skillId": "will-consistency", "xp": 15 },
+    "hydration_target": { "skillId": "will-recovery", "xp": 10 },
+    "sleep_target": { "skillId": "will-recovery", "xp": 15 },
+    "meditation_mindfulness": { "skillId": "craft-focus", "xp": 12 },
+    "task_completed": { "skillId": "craft-productivity", "xp": 10 },
+    "journal_entry": { "skillId": "craft-communication", "xp": 12 }
+  }
+}

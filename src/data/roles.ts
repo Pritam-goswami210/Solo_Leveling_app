@@ -1,0 +1,26 @@
+export const ROLE_OPTIONS = [
+  'School Student',
+  'College/University Student',
+  'Engineer',
+  'Software Developer',
+  'Teacher',
+  'Professor/Lecturer',
+  'Doctor',
+  'Nurse/Healthcare Worker',
+  'Researcher',
+  'Business Owner',
+  'Entrepreneur',
+  'Office/Corporate Worker',
+  'Freelancer',
+  'Designer/Artist',
+  'Writer/Content Creator',
+  'Government Employee',
+  'Athlete',
+  'Competitive Exam Aspirant',
+  'Job Seeker',
+  'Homemaker',
+  'Retired',
+  'Other',
+] as const;
+
+export type RoleOption = (typeof ROLE_OPTIONS)[number];

@@ -1,0 +1,58 @@
+{
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "First Task",
+      "description": "Take your first step on the path of self-mastery.",
+      "iconName": "shield",
+      "unlocked": false,
+      "unlockedAt": null,
+      "expReward": 50
+    },
+    {
+      "id": "ach-2",
+      "title": "7 Day Streak",
+      "description": "Maintain continuous daily routine completion for a week.",
+      "iconName": "flame",
+      "unlocked": false,
+      "unlockedAt": null,
+      "expReward": 100
+    },
+    {
+      "id": "ach-3",
+      "title": "10k Steps",
+      "description": "Push your physical limits through steady momentum.",
+      "iconName": "footprints",
+      "unlocked": false,
+      "unlockedAt": null,
+      "expReward": 50
+    },
+    {
+      "id": "ach-4",
+      "title": "Study Master",
+      "description": "Dedicate more than 10 hours to deliberate learning.",
+      "iconName": "book-open",
+      "unlocked": false,
+      "unlockedAt": null,
+      "expReward": 150
+    },
+    {
+      "id": "ach-5",
+      "title": "Iron Body",
+      "description": "Complete 10 intense workouts recorded in the System.",
+      "iconName": "dumbbell",
+      "unlocked": false,
+      "unlockedAt": null,
+      "expReward": 200
+    },
+    {
+      "id": "ach-6",
+      "title": "Hydration Lord",
+      "description": "Hit 3,000ml water goal 5 days in a row.",
+      "iconName": "droplet",
+      "unlocked": false,
+      "unlockedAt": null,
+      "expReward": 100
+    }
+  ]
+}

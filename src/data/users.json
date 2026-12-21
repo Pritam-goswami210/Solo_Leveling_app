@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "name": "Pritam",
+      "level": 12,
+      "exp": 842,
+      "title": "Shadow Walker",
+      "activeAvatarStageId": "stage-lv10",
+      "attributes": {
+        "strength": 68,
+        "discipline": 72,
+        "focus": 61,
+        "stamina": 66
+      }
+    },
+    {
+      "name": "Jinwoo",
+      "level": 25,
+      "exp": 350,
+      "title": "Shadow Commander",
+      "activeAvatarStageId": "stage-lv20",
+      "attributes": {
+        "strength": 88,
+        "discipline": 84,
+        "focus": 79,
+        "stamina": 82
+      }
+    },
+    {
+      "name": "Hunter",
+      "level": 5,
+      "exp": 120,
+      "title": "Hunter",
+      "activeAvatarStageId": "stage-lv5",
+      "attributes": {
+        "strength": 28,
+        "discipline": 32,
+        "focus": 25,
+        "stamina": 30
+      }
+    }
+  ]
+}

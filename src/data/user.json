@@ -1,0 +1,23 @@
+{
+  "name": "Hunter",
+  "title": "Awakened",
+  "level": 1,
+  "currentExp": 0,
+  "maxExp": 100,
+  "totalExp": 0,
+  "skillPoints": 0,
+  "attributes": {
+    "strength": 10,
+    "agility": 10,
+    "vitality": 10,
+    "discipline": 10,
+    "intelligence": 10,
+    "focus": 10
+  },
+  "unlockedTitles": [
+    "Awakened"
+  ],
+  "activeFrame": "default",
+  "activeWallpaper": "default",
+  "activeAvatarStageId": "stage-lv1"
+}

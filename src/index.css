@@ -1,0 +1,487 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   THE SYSTEM — Design System
+   Stitch reference: stitch_the_system_gamified_productivity / the_system
+   Tactile sci-fi fantasy glassmorphism + cold geometric brutalism.
+   ========================================================================== */
+
+@theme {
+  /* --- Surfaces (cold charcoal, never pure black) --- */
+  --color-surface: #121318;
+  --color-surface-dim: #121318;
+  --color-surface-bright: #38393f;
+  --color-surface-container-lowest: #0d0e13;
+  --color-surface-container-low: #1a1b21;
+  --color-surface-container: #1e1f25;
+  --color-surface-container-high: #292a2f;
+  --color-surface-container-highest: #34343a;
+  --color-surface-variant: #34343a;
+
+  /* --- Royal gold: sacred hologram accent --- */
+  --color-primary: #f2ca50;
+  --color-primary-container: #d4af37;
+  --color-primary-fixed: #ffe088;
+  --color-primary-fixed-dim: #e9c349;
+  --color-on-primary: #3c2f00;
+  --color-on-primary-container: #554300;
+  --color-secondary: #e3c46b;
+  --color-secondary-container: #685200;
+  --color-surface-tint: #e9c349;
+
+  /* --- Categorical affinities --- */
+  --color-tertiary: #93d7ff;          /* Work / Combat Intelligence */
+  --color-tertiary-container: #3bbffa;
+  --color-error: #ffb4ab;             /* Vitality / Health */
+  --color-error-container: #93000a;
+
+  /* --- Text --- */
+  --color-on-surface: #e3e1e9;
+  --color-on-surface-variant: #d0c5af;
+  --color-outline: #99907c;
+  --color-outline-variant: #4d4635;
+  --color-inverse-surface: #e3e1e9;
+
+  /* --- Legacy alias remap: existing screens used cyan/purple/amber as accents.
+         Reroute them onto the new palette so untouched screens inherit the new look. --- */
+  --color-cyan-300: #ffe088;
+  --color-cyan-400: #f2ca50;
+  --color-cyan-500: #d4af37;
+  --color-cyan-600: #b8992c;
+  --color-cyan-700: #8c7323;
+  --color-cyan-800: #5c4c18;
+  --color-cyan-900: #2e2610;
+  --color-cyan-950: #1d1909;
+
+  --color-purple-200: #c4b5fd;
+  --color-purple-300: #a78bfa;
+  --color-purple-400: #8b5cf6;
+  --color-purple-500: #7c4ced;
+  --color-purple-600: #6a3fd0;
+  --color-purple-900: #2a1a4d;
+  --color-purple-950: #1a1030;
+
+  --color-amber-300: #f0d98f;
+  --color-amber-400: #e3c46b;
+  --color-amber-500: #d4af37;
+  --color-amber-600: #b8992c;
+
+  /* --- Slate surfaces remapped to charcoal --- */
+  --color-slate-950: #0d0e13;
+  --color-slate-900: #121318;
+  --color-slate-800: #1e1f25;
+  --color-slate-700: #292a2f;
+  --color-slate-600: #34343a;
+  --color-slate-500: #6b6a72;
+  --color-slate-400: #99907c;
+  --color-slate-300: #b4b0a4;
+  --color-slate-200: #d0c5af;
+  --color-slate-100: #e3e1e9;
+  --color-slate-50: #f5f4f8;
+
+  /* --- Typography --- */
+  --font-display: "Bodoni Moda", "Plus Jakarta Sans", serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-technical: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-DEFAULT: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 0.75rem;
+  --radius-3xl: 0.75rem;
+
+  --animate-sys-spin-slow: sys-spin 40s linear infinite;
+}
+
+@keyframes sys-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@layer base {
+  :root {
+    /* Stitch palette aliases used across legacy components */
+    --bg-obsidian: #121318;
+    --surface-slate: #1a1b21;
+    --surface-border: #292a2f;
+    --gold-muted: #f2ca50;
+    --gold-dim: #8c7323;
+    --text-primary: #e3e1e9;
+    --text-muted: #99907c;
+
+    --bg-canvas: var(--bg-obsidian);
+    --bg-surface: var(--surface-slate);
+    --bg-elevated: #292a2f;
+    --color-cyan: var(--gold-muted);
+    --color-blue: #3bbffa;
+    --color-purple: #8b5cf6;
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-muted);
+    --color-text-muted: #6b6a72;
+  }
+
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-obsidian);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  }
+
+  /* Imperial decree styling: archaic authority, wide tracking, always uppercase. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Bodoni Moda", serif;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  p,
+  span,
+  a,
+  label {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    line-height: 1.5;
+  }
+
+  ::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #4d4635;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #8c7323;
+  }
+}
+
+/* ==========================================================================
+   Typography roles
+   ========================================================================== */
+
+.font-display {
+  font-family: "Bodoni Moda", serif;
+  text-transform: uppercase;
+}
+
+.font-body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+/* All data, stats, timers and system labels speak in monospace. */
+.font-technical {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   System containers — frosted floating glass panels
+   ========================================================================== */
+
+.mat-surface {
+  background-color: #1a1b21;
+  border: 1px solid #292a2f;
+  border-radius: 0.75rem;
+}
+
+.mat-glass {
+  background-color: rgba(18, 19, 24, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid #292a2f;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+}
+
+.mat-overlay {
+  background-color: rgba(13, 14, 19, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid #4d4635;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.2), 0 16px 48px rgba(0, 0, 0, 0.8);
+}
+
+/* Legacy surface helpers, kept so untouched screens stay coherent */
+.fantasy-card {
+  background: #1a1b21;
+  border: 1px solid #292a2f;
+  border-radius: 0.75rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fantasy-card-gold {
+  background: #1e1f25;
+  border: 1px solid rgba(140, 115, 35, 0.55);
+  border-radius: 0.75rem;
+  box-shadow: 0 0 12px rgba(140, 115, 35, 0.15), inset 0 0 8px rgba(140, 115, 35, 0.05);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   Primary Awakening button — obsidian fill, gold laser border, chamfered
+   ========================================================================== */
+
+.fantasy-button {
+  background: #1a1b21;
+  border: 1px solid #d4af37;
+  border-radius: 0.5rem;
+  color: #f2ca50;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fantasy-button:hover {
+  background: linear-gradient(90deg, #8c7323, #d4af37);
+  border-color: #f2ca50;
+  color: #3c2f00;
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
+}
+
+.fantasy-button:active {
+  background: #0d0e13;
+  color: #f2ca50;
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   Photonic glow tokens
+   ========================================================================== */
+
+.system-glow-cyan {
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.25);
+  border-color: #f2ca50;
+}
+
+.system-glow-amber {
+  box-shadow: 0 0 16px rgba(140, 115, 35, 0.25);
+  border-color: #8c7323;
+}
+
+.system-glow-purple {
+  box-shadow: 0 0 16px rgba(139, 92, 246, 0.15);
+}
+
+/* ==========================================================================
+   Architectural silhouettes — the app rejects organic curves
+   ========================================================================== */
+
+.chamfer {
+  clip-path: polygon(
+    0 8px,
+    8px 0,
+    calc(100% - 8px) 0,
+    100% 8px,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
+    8px 100%,
+    0 calc(100% - 8px)
+  );
+}
+
+/* Quest containers: single top-right notch. */
+.chamfer-tr {
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+}
+
+.chamfer-input {
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+/* Diamond controls: difficulty ranks, level tags, quest checkboxes. */
+.rank-diamond {
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+/* Regular vertical hexagon — avatar frames, attribute crests. */
+.hex-clip {
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+/* ==========================================================================
+   Component utilities
+   ========================================================================== */
+
+/* Gold vertex dots at the four chamfered corners of a system panel. */
+.sys-panel {
+  position: relative;
+  background: #1e1f25;
+  border: 1px solid #292a2f;
+  border-radius: 0.75rem;
+}
+
+.sys-panel::before,
+.sys-panel::after {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #d4af37;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.sys-panel::before {
+  top: 4px;
+  left: 4px;
+  box-shadow: calc(100% - 0px) 0 0 0 #d4af37;
+}
+
+.sys-panel::after {
+  bottom: 4px;
+  right: 4px;
+  box-shadow: calc(-100% - 0px) 0 0 0 #d4af37;
+}
+
+/* Monospace system coordinates / quest classification sub-label. */
+.sys-tag {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #99907c;
+}
+
+.sys-tag-primary {
+  color: #f2ca50;
+  font-weight: 700;
+}
+
+/* Segmented technical stat line: thin diagonal blocks, 2px gaps. */
+.segmented-track {
+  display: flex;
+  gap: 2px;
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+}
+
+.segmented-track > span {
+  flex: 1;
+  background: #292a2f;
+  clip-path: polygon(2px 0, 100% 0, calc(100% - 2px) 100%, 0 100%);
+}
+
+.segmented-track > span[data-on="true"] {
+  background: #f2ca50;
+  box-shadow: 0 0 6px rgba(242, 202, 80, 0.45);
+}
+
+/* Scanline film over critical overlays */
+.scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(227, 225, 233, 0.03) 0px,
+    rgba(227, 225, 233, 0.03) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+
+@keyframes sysFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sys-fade {
+  animation: sysFadeIn 0.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes sysGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 18px rgba(242, 202, 80, 0.18);
+  }
+  50% {
+    box-shadow: 0 0 34px rgba(242, 202, 80, 0.38);
+  }
+}
+
+.animate-sys-glow {
+  animation: sysGlow 3s ease-in-out infinite;
+}
+
+@keyframes sysCascade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-sys-cascade-1 {
+  animation: sysCascade 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes floatExp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.9);
+  }
+  15% {
+    opacity: 1;
+    transform: translate(-50%, -8px) scale(1.05);
+  }
+  75% {
+    opacity: 1;
+    transform: translate(-50%, -28px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -46px) scale(0.95);
+  }
+}
+
+.animate-float-exp {
+  animation: floatExp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
