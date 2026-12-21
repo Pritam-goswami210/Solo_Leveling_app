@@ -1,0 +1,6 @@
+{
+  "name": "The System - Real Life RPG Gamified Productivity",
+  "description": "Dark fantasy RPG productivity system: level up your real life with daily quests, workout tracking, habits, study logs, EXP gains, and skill progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
